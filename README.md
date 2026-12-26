@@ -23,7 +23,7 @@ wedding-invitation/
 | Bride | Sivakami, daughter of Mrs. Deepa Sajan & Mr. Sajan T. N., Thayeri House, Aripalam, Thrissur |
 | Date | Sunday, 31 January 2027 (1202 Makaram 17) |
 | Wedding / Muhurtham | 10:30 AM – 11:20 AM, KKMS Auditorium, Valavanangadi, Padiyoor |
-| Reception | 6:00 PM – 9:00 PM, Rajiv Gandhi Town Hall, Chalakudy |
+| Reception | 6:00 PM – 9:00 PM, Crescent Convention Centre, Chalakudy |
 | Sharing the happiness | Swathy C. S. |
 
 > The bride's name is spelled **Sivakami** on the printed card and is used that way throughout the site.
